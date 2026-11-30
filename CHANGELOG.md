@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.7.5](https://github.com/eopo/pagermon-ingest-core/compare/v1.7.4...v1.7.5) (2026-11-30)
+
+
+### Dependencies
+
+* **app:** bump the npm-runtime group with 2 updates ([#133](https://github.com/eopo/pagermon-ingest-core/issues/133)) ([041c739](https://github.com/eopo/pagermon-ingest-core/commit/041c739dafdbce9d33e21868f334af718b0f44c6))
+
 ## [1.7.4](https://github.com/eopo/pagermon-ingest-core/compare/v1.7.3...v1.7.4) (2026-11-23)
 
 
